@@ -1,222 +1,178 @@
-# 🗳️ EVM Reality Check
+# EVM Reality Check
 
 > An interactive educational web experience that explains Electronic Voting Machine (EVM) concepts through modern animations, simulations, and visual storytelling.
 
-![React](https://img.shields.io/badge/React-18-blue?logo=react)
-![Vite](https://img.shields.io/badge/Vite-5-purple?logo=vite)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3-38BDF8?logo=tailwindcss)
-![Framer Motion](https://img.shields.io/badge/Framer--Motion-Animation-black)
-![License](https://img.shields.io/badge/License-MIT-green)
+[![React](https://img.shields.io/badge/React-18-blue?logo=react)](https://react.dev)
+[![Vite](https://img.shields.io/badge/Vite-5-purple?logo=vite)](https://vitejs.dev)
+[![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3-38BDF8?logo=tailwindcss)](https://tailwindcss.com)
+[![Framer Motion](https://img.shields.io/badge/Framer_Motion-12-black?logo=framer)](https://www.framer.com/motion)
+[![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 
 ---
 
-## 🌐 Live Demo
+## Live Demo
 
-🔗 https://evm-reality-check.vercel.app/
-
----
-
-# 📖 About
-
-EVM Reality Check is an interactive educational website built to explain how an Electronic Voting Machine (EVM) conceptually works through visual simulations and engaging animations.
-
-Instead of lengthy articles or debates, the project presents information in an interactive format that encourages users to explore system architecture, voting workflow, and common misconceptions.
-
-The website is intended purely for educational purposes.
+[https://evm-reality-check.vercel.app](https://evm-reality-check.vercel.app)
 
 ---
 
-# ✨ Features
+## Demo
 
-## 🎯 Interactive Hero Section
-
-- Premium futuristic UI
-- Fully animated landing page
-- Smooth transitions
-- Responsive design
+<video src="Screen Recording.mp4" controls width="100%"></video>
 
 ---
 
-## 🗳️ Voting Demo
+## About
 
-Experience a simplified voting flow including:
+EVM Reality Check is an interactive educational website built to explain how an Electronic Voting Machine (EVM) works through visual simulations and engaging animations — no lengthy articles, no debates. Just explore, interact, and understand.
+
+Built purely for educational purposes.
+
+---
+
+## Features
+
+### Hero Section — Live EVM Simulation
+
+A dual-panel EVM simulation that auto-plays through the full voting cycle:
+
+- **Control Unit** — animated display cycling through STANDBY → ENABLED → LOCKED → PRINTING phases
+- **Ballot Unit** — 4 candidate buttons with vote-lock animation and phase-aware styling
+- **VVPAT slip** — printed verification slip appears after voting, no page layout shift
+
+### What Is EVM
+
+- Plain-language explanation of EVM architecture
+- Control Unit vs Ballot Unit breakdown
+- How votes are stored and counted
+
+### Inside The Machine
+
+Interactive visualization of internal EVM components:
+
+- Ballot Unit anatomy
+- Control Unit circuitry
+- VVPAT paper trail mechanism
+
+### Voting Demo
+
+Step-by-step simulation of the complete voting workflow:
 
 - Voter verification
 - Ballot activation
-- Vote selection
-- Vote recording
-- Verification process
+- Vote selection and recording
+- VVPAT verification
+
+### Myth vs Reality
+
+Side-by-side debunking of common EVM misconceptions with sourced technical context.
+
+### Hacker Mode
+
+A fun interactive parody of the viral claim that *"3 syntax errors are enough to hack an EVM."* Shows why real voting systems involve far more than fixing code syntax. Earn a downloadable completion certificate.
+
+### Verdict Section
+
+Summary of key takeaways with visual impact metrics.
+
+### About / Author
+
+Author card with GitHub link and downloadable certificate for completing Hacker Mode.
 
 ---
 
-## ⚙️ Inside The Machine
+## Tech Stack
 
-Interactive visualization of:
-
-- Ballot Unit
-- Control Unit
-- Verification Window
-
-Includes:
-
-- Component explanations
-- System workflow
-- Educational animations
+| Layer | Technology |
+|---|---|
+| UI Framework | React 18 |
+| Build Tool | Vite 5 |
+| Styling | Tailwind CSS 3 |
+| Animations | Framer Motion 12 |
+| Icons | Lucide React |
+| Screenshot | html2canvas |
+| Deployment | Vercel |
 
 ---
 
-## 🔐 Security Layers
-
-Learn about multiple conceptual layers including:
-
-- Physical Security
-- Operational Procedures
-- Verification Process
-- Audit Concepts
-
----
-
-## 💻 Hacker Mode
-
-A fun interactive parody inspired by the popular internet claim that:
-
-> "3 syntax errors are enough to hack an EVM."
-
-The simulation demonstrates why real-world systems involve significantly more than fixing code syntax.
-
----
-
-## 📜 Certificate
-
-Users can download a fun completion certificate after finishing Hacker Mode.
-
----
-
-# 🛠 Tech Stack
-
-- React
-- Vite
-- Tailwind CSS
-- Framer Motion
-- JavaScript (ES6+)
-- HTML5
-- CSS3
-
----
-
-# 📂 Project Structure
+## Project Structure
 
 ```
 src/
-│
 ├── components/
-│
+│   ├── common/
+│   │   ├── PremiumFooter.jsx
+│   │   └── ScrollProgress.jsx
+│   └── hacker/
+│       ├── CodeBlock.jsx
+│       ├── RealityCheckCard.jsx
+│       └── TerminalWindow.jsx
 ├── sections/
-│   ├── HeroSection
-│   ├── VotingDemoSection
-│   ├── InsideTheMachine
-│   ├── MythRealitySection
-│   ├── HackerModeSection
-│   ├── AuthorSection
-│
-├── assets/
-│
+│   ├── HeroSection.jsx          ← dual-panel EVM simulation
+│   ├── WhatIsEvmSection.jsx
+│   ├── InsideTheMachine.jsx
+│   ├── VotingDemoSection.jsx
+│   ├── MythRealitySection.jsx
+│   ├── HackerModeSection.jsx
+│   ├── VerdictSection.jsx
+│   └── AuthorSection.jsx
 ├── App.jsx
-│
-└── main.jsx
+├── main.jsx
+└── index.css
 ```
 
 ---
 
-# 🚀 Getting Started
-
-Clone the repository
+## Getting Started
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/evm-reality-check.git
-```
-
-Go inside project
-
-```bash
+# Clone
+git clone https://github.com/Lagadnakul/evm-reality-check.git
 cd evm-reality-check
-```
 
-Install dependencies
-
-```bash
+# Install
 npm install
-```
 
-Run locally
-
-```bash
+# Dev server
 npm run dev
-```
 
-Build production version
-
-```bash
+# Production build
 npm run build
+
+# Preview build locally
+npm run preview
 ```
 
 ---
 
-# 🎯 Purpose
+## Deployment
 
-The purpose of this project is to:
-
-- Encourage curiosity
-- Explain concepts visually
-- Promote critical thinking
-- Showcase interactive frontend development
+Deployed on **Vercel** with SPA rewrite rules, immutable asset caching, and security headers configured in `vercel.json`.
 
 ---
 
-# ⚠️ Disclaimer
+## Purpose
 
-This website is an educational and conceptual project.
-
-It does not represent, replicate, or analyze any real election infrastructure or make claims regarding real-world election systems.
-
-The "Hacker Mode" section is a humorous educational parody inspired by a viral internet programming joke and should not be interpreted as a technical demonstration of any real system.
-
----
-
-# 📸 Preview
-
-*(Add screenshots here after uploading them.)*
+- Encourage curiosity about civic tech
+- Explain complex technical concepts visually
+- Promote critical thinking over misinformation
+- Demonstrate interactive frontend development
 
 ---
 
-# 💡 Future Improvements
+## Disclaimer
 
-- Dark/Light theme
-- Multiple language support
-- Accessibility improvements
-- More educational simulations
-- Mobile-first interactions
+This is an educational and conceptual project. It does not represent, replicate, or analyze any real election infrastructure, nor does it make claims about real-world election systems.
+
+The Hacker Mode section is a humorous educational parody inspired by a viral internet joke and should not be interpreted as a technical demonstration of any real system.
 
 ---
 
-# 👨‍💻 Author
+## Author
 
-**Nakul Lagad**
-
-M.Tech (AI & Data Science)
-
+**Nakul Lagad**  
+M.Tech — AI & Data Science  
 Full Stack + AI Developer
 
-GitHub:
-https://github.com/Lagadnakul
-
-LinkedIn:
-www.linkedin.com/in/nakul-lagad
-
----
-
-# ⭐ Support
-
-If you found this project interesting, consider giving it a ⭐ on GitHub.
-
-Feedback and suggestions are always welcome.
+- GitHub: [github.com/Lagadnakul](https://github.com/Lagadnakul)
+- LinkedIn: [linkedin.com/in/nakul-lagad](https://www.linkedin.com/in/nakul-lagad)
